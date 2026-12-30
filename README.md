@@ -1,4 +1,4 @@
-# HelmetHead-2085 | Safety Helmet Detection
+# # HelmetHead-2085: A Dataset Reconstruction and Bias Analysis for Safety Helmet Detection
 
 I built HelmetHead-2085 to detect whether each person in a construction scene is wearing a safety helmet. I manually drew **4,735 head-level bounding boxes across 2,085 images** and used Python to reconstruct the collection, verify its sources and analyse the annotations.
 
