@@ -20,8 +20,7 @@ An early detector sometimes mistook ordinary hats for safety helmets. To study t
 
 Each YOLO row describes one head: `class_id x_center y_center width height`. Coordinates and dimensions are normalized to the image. Class `0` is `helmet`; class `1` is `no_helmet`, including bare heads and ordinary hats. In 126 images, both classes appear together.
 
-I matched all 1,800 base images to three local archives using SHA-256 file hashes, then verified the dataset and version IDs against Meta Kaggle. The largest source was originally labelled for safety vests. I drew 3,248 new head boxes on 1,267 of its images rather than converting the vest labels.
-
+I matched all 1,800 base images to three local archives using SHA-256 file hashes, then verified the dataset and version IDs against Meta Kaggle.
 ## What changed besides class balance?
 
 The extension added 29.2% more `no_helmet` boxes, but it also changed how people appeared in the images.
