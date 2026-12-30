@@ -4,7 +4,7 @@
 
 A prototype mistook ordinary hats for safety helmets. I annotated 285 additional images to test that failure mode. The new examples also changed the task: the median hat box covered **9.94×** as much of the image as a No Helmet box in the original collection.
 
-[Technical report](docs/technical-report.md) · [Printable PDF](docs/technical-report.pdf) · [Sources](docs/provenance.md) · [Statistics](data/fig09_summary.csv)
+[Technical report](docs/technical-report.md) · [Sources](docs/provenance.md) · [Statistics](data/fig09_summary.csv)
 
 ## Annotations and availability
 
