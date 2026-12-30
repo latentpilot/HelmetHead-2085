@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/37007408/README.md)
-
 # HelmetHead-2085 | Safety Helmet Detection
 
 A prototype mistook ordinary hats for safety helmets. I annotated 285 additional images to test that failure mode. The new examples also changed the task: the median hat box covered **9.94×** as much of the image as a No Helmet box in the original collection.
@@ -18,7 +16,7 @@ Each YOLO row describes one head: `class_id x_center y_center width height`, wit
 
 This release includes nine figures and aggregate statistics. The counts describe the research collection. Photographs and per-image YOLO files are not included. [Source records and rights status](docs/provenance.md).
 
-![No Helmet annotations increased from 1,037 to 1,340.](assets/fig03.jpeg)
+![No Helmet annotations increased from 1,037 to 1,340.](assets/fig03.png)
 
 ## What the data show
 

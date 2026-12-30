@@ -1,10 +1,8 @@
-[provenance.md](https://github.com/user-attachments/files/37007534/provenance.md)
-
 # Data provenance
 
 [Overview](../README.md) · [Technical report](technical-report.md)
 
-![Figure 1: Selected images and independently drawn boxes by source](../assets/fig01_sources.jpeg)
+![Figure 1: Selected images and independently drawn boxes by source](../assets/fig01_sources.png)
 
 | Kaggle listing | Publisher | Dataset ID / version ID | Images | New boxes | Listed licence |
 |---|---|---|---:|---:|---|
