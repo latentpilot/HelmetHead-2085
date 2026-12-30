@@ -20,6 +20,6 @@ This release includes nine figures and aggregate statistics. The counts describe
 
 ## What the data show
 
-- I traced all 1,800 base images to three Kaggle releases and independently drew the head boxes, including 3,248 on images distributed for vest detection.
+- I traced all 1,800 base images to three Kaggle releases and independently drew the head boxes.
 - The middle 50% of ordinary-hat centres spanned only 7.05% of image width, versus 35.72% for base No Helmet boxes.
 - The extension increased the No Helmet share from 23.4% to 28.3%. Whether it reduces false helmet predictions remains untested. [See the six distribution plots](assets/fig09.pdf).
