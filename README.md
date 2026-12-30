@@ -2,7 +2,7 @@
 
 I built HelmetHead-2085 to detect whether each person in a construction scene is wearing a safety helmet. I manually drew **4,735 head-level bounding boxes across 2,085 images** and used Python to reconstruct the collection, verify its sources and analyse the annotations.
 
-[Technical report](docs/technical-report.md) · [Data sources](docs/provenance.md) · [Summary statistics](data/fig09_summary.csv) · [Distribution plots (PDF)](assets/fig09.pdf)
+[Technical report](docs/technical-report.md) · [Data sources](docs/provenance.md) · [Summary statistics](data/fig09_summary.csv)
 
 ## Why ordinary hats matter
 
