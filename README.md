@@ -48,4 +48,12 @@ These findings describe the data, not a gain in accuracy. The next experiment wi
 
 ## Data availability
 
-The linked report, figures and aggregate statistics document the research collection. They do not include the photographs or individual YOLO files. See [source records and redistribution status](docs/provenance.md) for the recorded licences and unresolved permissions.
+[HelmetHead-2085 v1.0.0](https://github.com/latentpilot/Data-centric-helmet-detection/releases/tag/v1.0.0)
+includes 2,085 images and their corresponding YOLO labels
+(4,735 bounding boxes).
+
+Open **Assets** on the release page and select the dataset
+archive, not the source code archive.
+
+For attribution and source-specific terms, see
+[Data provenance](docs/provenance.md).
