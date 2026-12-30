@@ -1,26 +1,27 @@
-[README.md](https://github.com/user-attachments/files/37006192/README.md)
-# Data-Centric Helmet Detection
+[README.md](https://github.com/user-attachments/files/37007408/README.md)
 
-A prototype mistook ordinary hats for safety helmets. I added 285 images of ordinary hats to address that failure, then checked what else changed in the dataset.
+# HelmetHead-2085 | Safety Helmet Detection
 
-**The new examples were also much larger.** The median ordinary-hat box covered 16.19% of the image, versus 1.63% for heads without safety helmets in the base collection. That 9.94× difference makes object size a potential confounder when testing whether the detector learned to distinguish headwear.
+A prototype mistook ordinary hats for safety helmets. I annotated 285 additional images to test that failure mode. The new examples also changed the task: the median hat box covered **9.94×** as much of the image as a No Helmet box in the original collection.
 
-[Technical report](docs/technical-report.md) · [Source records](docs/provenance.md) · [Distribution plots (PDF)](assets/fig09.pdf) · [Summary statistics](data/fig09_summary.csv)
+[Technical report](docs/technical-report.md) · [Printable PDF](docs/technical-report.pdf) · [Sources](docs/provenance.md) · [Statistics](data/fig09_summary.csv)
 
-## HelmetHead-2085
+## Annotations and availability
 
-| Collection | Images | Helmet | No Helmet | Total boxes |
+Each YOLO row describes one head: `class_id x_center y_center width height`, with coordinates normalized to the image. Ordinary hats are labelled **No Helmet**, not background. The three analysis groups are not three training classes.
+
+| Research subset | Images | Helmet | No Helmet | Boxes |
 |---|---:|---:|---:|---:|
 | Base | 1,800 | 3,395 | 1,037 | 4,432 |
 | Ordinary hats | 285 | 0 | 303 | 303 |
 | **Total** | **2,085** | **3,395** | **1,340** | **4,735** |
 
-![No Helmet annotations increased from 1,037 to 1,340 while Helmet remained at 3,395.](assets/fig03.jpeg)
+This release includes nine figures and aggregate statistics. The counts describe the research collection. Photographs and per-image YOLO files are not included. [Source records and rights status](docs/provenance.md).
 
-## What I built
+![No Helmet annotations increased from 1,037 to 1,340.](assets/fig03.jpeg)
 
-- Drew head-level bounding boxes independently, including 3,248 boxes on images originally distributed for vest detection.
-- Recovered the source of all 1,800 base images using file hashes, archived download records and Meta Kaggle.
-- Compared box size, position and scene density across sources to design a more informative detector evaluation.
+## What the data show
 
-**Status:** Dataset analysis complete. The No Helmet share rose from 23.4% to 28.3%; whether this reduces false helmet predictions remains untested. This repository shares aggregate evidence, not photographs, individual labels or model weights.
+- I traced all 1,800 base images to three Kaggle releases and independently drew the head boxes, including 3,248 on images distributed for vest detection.
+- The middle 50% of ordinary-hat centres spanned only 7.05% of image width, versus 35.72% for base No Helmet boxes.
+- The extension increased the No Helmet share from 23.4% to 28.3%. Whether it reduces false helmet predictions remains untested. [See the six distribution plots](assets/fig09.pdf).
