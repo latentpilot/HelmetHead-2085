@@ -1,6 +1,9 @@
+[technical-report.md](https://github.com/user-attachments/files/37007577/technical-report.md)
 # HelmetHead-2085 | Technical report
 
-[Overview](../README.md) · [Provenance](provenance.md) · [Statistics](../data/fig09_summary.csv)
+[Printable PDF](technical-report.pdf) · [Overview](../README.md) · [Provenance](provenance.md) · [Statistics](../data/fig09_summary.csv)
+
+The ordinary-hat extension improved numerical class balance but changed object scale and framing. The median area ratio was 16.1888 / 1.6284 = 9.94. This is an area ratio, not a width ratio or a performance gain.
 
 ## 1. Task and sampling
 
