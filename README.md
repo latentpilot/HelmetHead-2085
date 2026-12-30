@@ -1,6 +1,7 @@
 # HelmetHead-2085 | Safety Helmet Detection
 
-A prototype mistook ordinary hats for safety helmets. I annotated 285 additional images to test that failure mode. The new examples also changed the task: the median hat box covered **9.94×** as much of the image as a No Helmet box in the original collection.
+HelmetHead-2085 is a manually annotated computer vision dataset for safety helmet detection in construction and industrial environments. It contains 2,085 images and 4,735 independently annotated bounding boxes across two classes: Helmet and No Helmet.
+The project focuses on data-centric AI through multi-source dataset curation, manual annotation, data quality assurance, and exploratory data analysis. An additional collection of 285 ordinary-hat images was curated to address false-positive detections caused by visually similar headwear.
 
 [Technical report](docs/technical-report.md) · [Sources](docs/provenance.md) · [Statistics](data/fig09_summary.csv)
 
