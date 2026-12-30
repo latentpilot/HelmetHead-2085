@@ -18,6 +18,14 @@
 
 The 285 ordinary-hat images came from web searches and third-party sites. They are outside the 1,800-file Kaggle mapping. The vest listing credits Roboflow contributors.
 
-## Publication boundary
+## Publication scope and data availability
 
-Kaggle publishers are not necessarily original photographers. Listed licences describe platform records, not a blanket grant for this collection. Unknown entries remain unresolved. This package excludes source photos, individual labels, local mappings and download credentials. The aggregate CSV supports checking the reported comparisons, not regenerating every plot from raw observations.
+The repository's default branch contains project documentation, aggregate statistics and visualisations.
+
+The separately published GitHub Release is described in the README under Data Availability.
+
+The original photographs originate from multiple third-party sources. Their respective ownership and licensing terms are documented below.
+
+The independently created annotations and the underlying photographs are treated as separate publication components.
+
+Local archive mappings and download credentials are not distributed.
